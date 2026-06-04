@@ -1,0 +1,1742 @@
+/* =========================================
+   RESET
+========================================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:
+'Poppins',
+sans-serif;
+
+background:
+#080305;
+
+color:#ffffff;
+
+overflow:hidden;
+
+min-height:100vh;
+
+position:relative;
+
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+h1,h2,h3{
+
+font-family:
+'Great Vibes',
+cursive;
+
+font-weight:400;
+
+}
+
+p{
+
+line-height:1.8;
+
+}
+
+button{
+
+font-family:
+'Poppins',
+sans-serif;
+
+}
+
+/* =========================================
+   HIDDEN
+========================================= */
+
+.hidden{
+
+display:none !important;
+
+}
+
+/* =========================================
+   LOVE SKY BACKGROUND
+========================================= */
+
+#loveField{
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:-10;
+
+background:
+
+radial-gradient(
+circle at top,
+#350512 0%,
+#1b050b 35%,
+#090304 100%
+);
+
+}
+
+/* =========================================
+   LOVE PARTICLE
+========================================= */
+
+.loveParticle{
+
+position:absolute;
+
+bottom:-50px;
+
+color:#ff5d84;
+
+opacity:.7;
+
+filter:
+
+drop-shadow(
+0 0 6px rgba(255,90,130,.8)
+)
+
+drop-shadow(
+0 0 12px rgba(255,90,130,.5)
+);
+
+animation:
+floatLove linear infinite;
+
+}
+
+@keyframes floatLove{
+
+0%{
+
+transform:
+
+translateY(0)
+scale(.7)
+rotate(0deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+90%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(-120vh)
+scale(1.2)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* =========================================
+   SOFT GLOW LAYER
+========================================= */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+background:
+
+radial-gradient(
+circle at 20% 20%,
+rgba(255,90,120,.12),
+transparent 30%
+),
+
+radial-gradient(
+circle at 80% 30%,
+rgba(255,90,120,.08),
+transparent 30%
+),
+
+radial-gradient(
+circle at 50% 80%,
+rgba(255,90,120,.08),
+transparent 40%
+);
+
+z-index:-5;
+
+}
+
+/* =========================================
+   GLASSMORPHISM
+========================================= */
+
+.glass{
+
+background:
+
+rgba(255,255,255,.07);
+
+backdrop-filter:
+blur(18px);
+
+-webkit-backdrop-filter:
+blur(18px);
+
+border:
+
+1px solid
+rgba(255,255,255,.12);
+
+box-shadow:
+
+0 10px 40px
+rgba(0,0,0,.35),
+
+0 0 30px
+rgba(255,90,120,.08);
+
+border-radius:32px;
+
+}
+
+/* =========================================
+   SECTION BASE
+========================================= */
+
+section{
+
+width:100%;
+
+height:100vh;
+
+padding:20px;
+
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:
+rgba(255,255,255,.05);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:
+rgba(255,255,255,.2);
+
+border-radius:999px;
+
+}
+
+/* =========================================
+   BUTTON GLOBAL
+========================================= */
+
+button{
+
+border:none;
+
+cursor:pointer;
+
+padding:
+
+14px 28px;
+
+border-radius:999px;
+
+font-size:15px;
+
+font-weight:600;
+
+color:white;
+
+background:
+
+linear-gradient(
+135deg,
+#ff5d84,
+#ff87a5
+);
+
+transition:
+all .3s ease;
+
+box-shadow:
+
+0 8px 20px
+rgba(255,90,130,.25);
+
+}
+
+button:hover{
+
+transform:
+
+translateY(-2px)
+scale(1.02);
+
+}
+
+button:active{
+
+transform:
+scale(.98);
+
+}
+/* =========================================
+   OPENING SECTION
+========================================= */
+
+#openingSection{
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+}
+
+.openingBox{
+
+width:100%;
+max-width:900px;
+
+padding:20px;
+
+}
+
+.openingTitle{
+
+font-size:
+
+clamp(
+3.5rem,
+10vw,
+7rem
+);
+
+line-height:1.1;
+
+color:#ffd7e2;
+
+text-shadow:
+
+0 0 15px
+rgba(255,120,160,.5),
+
+0 0 35px
+rgba(255,120,160,.3);
+
+animation:
+titleFloat 5s ease-in-out infinite;
+
+}
+
+@keyframes titleFloat{
+
+0%,100%{
+
+transform:
+translateY(0);
+
+}
+
+50%{
+
+transform:
+translateY(-8px);
+
+}
+
+}
+
+.openingText{
+
+margin-top:25px;
+
+font-size:
+
+clamp(
+1rem,
+2vw,
+1.2rem
+);
+
+opacity:.9;
+
+line-height:1.9;
+
+}
+
+/* =========================================
+   HEART BUTTON
+========================================= */
+
+#heartButton{
+
+width:180px;
+height:165px;
+
+margin:
+
+50px auto 20px;
+
+position:relative;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+cursor:pointer;
+
+transition:
+all .45s ease;
+
+animation:
+heartbeat 2s infinite;
+
+user-select:none;
+
+}
+
+@keyframes heartbeat{
+
+0%,100%{
+
+transform:
+scale(1);
+
+}
+
+20%{
+
+transform:
+scale(1.08);
+
+}
+
+40%{
+
+transform:
+scale(1);
+
+}
+
+60%{
+
+transform:
+scale(1.12);
+
+}
+
+80%{
+
+transform:
+scale(1);
+
+}
+
+}
+
+#heartButton::before,
+#heartButton::after{
+
+content:"";
+
+position:absolute;
+
+width:90px;
+height:145px;
+
+background:
+
+linear-gradient(
+180deg,
+#ff7ba1,
+#ff4f79
+);
+
+border-radius:
+90px 90px 0 0;
+
+box-shadow:
+
+0 0 30px
+rgba(255,90,120,.5);
+
+}
+
+#heartButton::before{
+
+left:90px;
+
+transform:
+rotate(-45deg);
+
+transform-origin:
+0 100%;
+
+}
+
+#heartButton::after{
+
+left:0;
+
+transform:
+rotate(45deg);
+
+transform-origin:
+100% 100%;
+
+}
+
+#heartButton span{
+
+position:relative;
+
+z-index:10;
+
+font-size:1.15rem;
+
+font-weight:700;
+
+color:white;
+
+text-shadow:
+
+0 0 8px rgba(0,0,0,.3);
+
+}
+
+#heartButton:hover{
+
+filter:
+brightness(1.08);
+
+}
+
+#heartHint{
+
+margin-top:20px;
+
+opacity:.8;
+
+font-size:.95rem;
+
+animation:
+hintBlink 2.5s infinite;
+
+}
+
+@keyframes hintBlink{
+
+0%,100%{
+
+opacity:.5;
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+#heroSection{
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+}
+
+.heroCard{
+
+width:min(
+900px,
+100%
+);
+
+padding:50px;
+
+text-align:center;
+
+}
+
+.heroCard h1{
+
+font-size:
+
+clamp(
+3rem,
+8vw,
+6rem
+);
+
+color:#ffd6df;
+
+margin-bottom:25px;
+
+text-shadow:
+
+0 0 18px
+rgba(255,120,160,.4);
+
+}
+
+.heroCard p{
+
+font-size:
+
+clamp(
+1rem,
+2vw,
+1.2rem
+);
+
+line-height:2.1;
+
+opacity:.95;
+
+}
+
+/* =========================================
+   VISUAL NOVEL
+========================================= */
+
+#novelSection{
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:25px;
+
+}
+
+.novelContainer{
+
+width:min(
+950px,
+100%
+);
+
+}
+
+/* =========================================
+   CHARACTER NAME
+========================================= */
+
+.characterName{
+
+display:inline-block;
+
+padding:
+
+8px 18px;
+
+border-radius:999px;
+
+background:
+
+rgba(255,90,130,.15);
+
+border:
+
+1px solid
+rgba(255,90,130,.3);
+
+font-weight:700;
+
+margin-bottom:12px;
+
+color:#ffd4df;
+
+}
+
+/* =========================================
+   DIALOG BOX
+========================================= */
+
+.dialogBox{
+
+padding:35px;
+
+min-height:250px;
+
+display:flex;
+
+align-items:center;
+
+}
+
+#dialogText{
+
+font-family:
+'Cormorant Garamond',
+serif;
+
+font-size:
+
+clamp(
+2rem,
+5vw,
+3rem
+);
+
+line-height:1.6;
+
+color:#fff8fb;
+
+}
+
+/* =========================================
+   NEXT BUTTON
+========================================= */
+
+#nextBtn{
+
+margin-top:25px;
+
+}
+
+/* =========================================
+   INPUT AREA
+========================================= */
+
+#inputArea{
+
+margin-top:25px;
+
+display:none;
+
+}
+
+#storyInput{
+
+width:100%;
+
+padding:16px 18px;
+
+border:none;
+
+outline:none;
+
+border-radius:18px;
+
+background:
+
+rgba(255,255,255,.12);
+
+color:white;
+
+font-size:1rem;
+
+margin-bottom:15px;
+
+backdrop-filter:
+blur(10px);
+
+}
+
+#storyInput::placeholder{
+
+color:
+rgba(255,255,255,.65);
+
+}
+
+/* =========================================
+   CHOICE AREA
+========================================= */
+
+#choiceArea{
+
+display:none;
+
+flex-direction:column;
+
+gap:12px;
+
+margin-top:25px;
+
+}
+
+.choiceBtn{
+
+width:100%;
+
+text-align:left;
+
+padding:16px 18px;
+
+background:
+
+rgba(255,255,255,.08);
+
+border:
+
+1px solid
+rgba(255,255,255,.08);
+
+}
+
+.choiceBtn:hover{
+
+background:
+
+rgba(255,255,255,.14);
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media(max-width:768px){
+
+.openingTitle{
+
+font-size:4rem;
+
+}
+
+#heartButton{
+
+transform:
+scale(.85);
+
+}
+
+.heroCard{
+
+padding:30px;
+
+}
+
+.dialogBox{
+
+min-height:200px;
+
+padding:25px;
+
+}
+
+#dialogText{
+
+font-size:1.8rem;
+
+}
+
+}
+/* =========================================
+   TIMELINE SECTION
+========================================= */
+
+#timelineSection{
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:25px;
+
+}
+
+.timelineWrapper{
+
+width:min(
+1000px,
+100%
+);
+
+padding:45px;
+
+text-align:center;
+
+}
+
+.timelineWrapper h2{
+
+font-size:
+
+clamp(
+3rem,
+8vw,
+5rem
+);
+
+margin-bottom:35px;
+
+color:#ffd5df;
+
+text-shadow:
+
+0 0 18px
+rgba(255,120,160,.35);
+
+}
+
+/* =========================================
+   TIMELINE GRID
+========================================= */
+
+.timeline{
+
+display:grid;
+
+grid-template-columns:
+repeat(4,1fr);
+
+gap:18px;
+
+}
+
+.timelineItem{
+
+padding:25px;
+
+border-radius:25px;
+
+background:
+
+rgba(255,255,255,.08);
+
+backdrop-filter:
+blur(15px);
+
+border:
+
+1px solid
+rgba(255,255,255,.12);
+
+transition:
+all .4s ease;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.timelineItem:hover{
+
+transform:
+
+translateY(-6px)
+scale(1.02);
+
+background:
+
+rgba(255,255,255,.12);
+
+}
+
+.timelineItem::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:3px;
+
+background:
+
+linear-gradient(
+90deg,
+#ff6c93,
+#ffb5c7
+);
+
+}
+
+.timelineItem span{
+
+display:block;
+
+font-size:1.7rem;
+
+font-weight:700;
+
+color:#ffbfd0;
+
+margin-bottom:10px;
+
+}
+
+.timelineItem p{
+
+font-size:.95rem;
+
+line-height:1.7;
+
+}
+
+/* =========================================
+   PHOTO SECTION
+========================================= */
+
+.photoScene{
+
+position:absolute;
+
+inset:0;
+
+overflow:hidden;
+
+background:black;
+
+}
+
+.photoScene img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+animation:
+photoZoom 18s linear infinite;
+
+filter:
+
+brightness(.88)
+contrast(1.05);
+
+}
+
+/* cinematic zoom */
+
+@keyframes photoZoom{
+
+0%{
+
+transform:
+scale(1);
+
+}
+
+100%{
+
+transform:
+scale(1.12);
+
+}
+
+}
+
+/* =========================================
+   PHOTO OVERLAY
+========================================= */
+
+.photoOverlay{
+
+position:absolute;
+
+inset:0;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+padding:30px;
+
+background:
+
+linear-gradient(
+180deg,
+rgba(0,0,0,.25),
+rgba(0,0,0,.45)
+);
+
+}
+
+.photoOverlay h2{
+
+font-family:
+'Cormorant Garamond',
+serif;
+
+font-size:
+
+clamp(
+2.2rem,
+6vw,
+4rem
+);
+
+max-width:900px;
+
+line-height:1.4;
+
+color:white;
+
+text-shadow:
+
+0 3px 15px
+rgba(0,0,0,.5);
+
+margin-bottom:25px;
+
+}
+
+/* =========================================
+   PHOTO BUTTON
+========================================= */
+
+.photoBtn{
+
+min-width:180px;
+
+}
+
+/* =========================================
+   PROLOG SECTION
+========================================= */
+
+#prologSection{
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:25px;
+
+}
+
+.prologCard{
+
+width:min(
+900px,
+100%
+);
+
+padding:45px;
+
+text-align:center;
+
+}
+
+/* =========================================
+   PROLOG TEXT
+========================================= */
+
+#prologText{
+
+font-family:
+'Cormorant Garamond',
+serif;
+
+font-size:
+
+clamp(
+2.2rem,
+5vw,
+3.4rem
+);
+
+line-height:1.7;
+
+color:#fff7fa;
+
+min-height:220px;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+}
+
+/* =========================================
+   PROLOG BUTTON
+========================================= */
+
+#prologBtn{
+
+margin-top:25px;
+
+}
+
+/* =========================================
+   FADE IN EFFECT
+========================================= */
+
+@keyframes fadeInUp{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+.timelineItem,
+.photoOverlay h2,
+.prologCard{
+
+animation:
+fadeInUp .8s ease;
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media(max-width:900px){
+
+.timeline{
+
+grid-template-columns:
+1fr;
+
+}
+
+.timelineWrapper{
+
+padding:30px;
+
+}
+
+.timelineWrapper h2{
+
+margin-bottom:25px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.photoOverlay h2{
+
+font-size:2rem;
+
+}
+
+#prologText{
+
+font-size:1.9rem;
+
+min-height:180px;
+
+}
+
+}
+/* =========================================
+   LETTER SECTION
+========================================= */
+
+#letterSection{
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:20px;
+
+}
+
+/* =========================================
+   LETTER PAPER
+========================================= */
+
+.letterPaper{
+
+width:min(
+950px,
+100%
+);
+
+height:85vh;
+
+overflow-y:auto;
+
+background:
+
+linear-gradient(
+180deg,
+#fffdfc 0%,
+#fff9f7 100%
+);
+
+border-radius:32px;
+
+padding:50px;
+
+box-shadow:
+
+0 20px 60px
+rgba(0,0,0,.35),
+
+0 0 30px
+rgba(255,180,190,.15);
+
+color:#2d1b1f;
+
+position:relative;
+
+}
+
+/* glow tipis */
+
+.letterPaper::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:0;
+right:0;
+
+height:6px;
+
+background:
+
+linear-gradient(
+90deg,
+#ff6d96,
+#ffb7ca,
+#ff6d96
+);
+
+}
+
+/* =========================================
+   LETTER TITLE
+========================================= */
+
+.letterPaper h1{
+
+font-family:
+'Great Vibes',
+cursive;
+
+font-size:
+
+clamp(
+3rem,
+8vw,
+5rem
+);
+
+text-align:center;
+
+color:#d84d78;
+
+margin-bottom:35px;
+
+text-shadow:
+
+0 0 10px
+rgba(255,120,150,.2);
+
+}
+
+/* =========================================
+   LETTER CONTENT
+========================================= */
+
+#letterContent{
+
+font-family:
+'Cormorant Garamond',
+serif;
+
+font-size:
+
+clamp(
+1.4rem,
+2vw,
+1.9rem
+);
+
+line-height:2;
+
+}
+
+/* =========================================
+   LETTER PARAGRAPH
+========================================= */
+
+.letterParagraph{
+
+margin-bottom:28px;
+
+opacity:0;
+
+transform:
+translateY(-20px);
+
+animation:
+letterDrop .8s ease forwards;
+
+}
+
+@keyframes letterDrop{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(-20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+/* =========================================
+   LETTER BUTTON
+========================================= */
+
+#letterContent button{
+
+margin-top:40px;
+
+display:block;
+
+}
+
+/* =========================================
+   ENDING SECTION
+========================================= */
+
+#endingSection{
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:25px;
+
+}
+
+/* =========================================
+   ENDING CARD
+========================================= */
+
+.endingCard{
+
+width:min(
+900px,
+100%
+);
+
+padding:50px;
+
+text-align:center;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+/* glow */
+
+.endingCard::before{
+
+content:"";
+
+position:absolute;
+
+width:300px;
+height:300px;
+
+background:
+
+radial-gradient(
+circle,
+rgba(255,120,150,.18),
+transparent 70%
+);
+
+top:-120px;
+left:-120px;
+
+pointer-events:none;
+
+}
+
+.endingCard::after{
+
+content:"";
+
+position:absolute;
+
+width:300px;
+height:300px;
+
+background:
+
+radial-gradient(
+circle,
+rgba(255,120,150,.12),
+transparent 70%
+);
+
+bottom:-120px;
+right:-120px;
+
+pointer-events:none;
+
+}
+
+/* =========================================
+   ENDING TITLE
+========================================= */
+
+.endingCard h1{
+
+font-size:
+
+clamp(
+3rem,
+8vw,
+5.5rem
+);
+
+color:#ffd6df;
+
+margin-bottom:10px;
+
+text-shadow:
+
+0 0 20px
+rgba(255,120,150,.25);
+
+}
+
+.endingCard h2{
+
+font-family:
+'Cormorant Garamond',
+serif;
+
+font-size:
+
+clamp(
+1.4rem,
+3vw,
+2rem
+);
+
+margin-bottom:25px;
+
+color:#ffe7ed;
+
+}
+
+/* =========================================
+   ENDING TEXT
+========================================= */
+
+.endingCard p{
+
+font-size:
+
+clamp(
+1rem,
+2vw,
+1.15rem
+);
+
+line-height:2;
+
+margin-bottom:20px;
+
+opacity:.95;
+
+}
+
+/* =========================================
+   SIGNATURE
+========================================= */
+
+.signature{
+
+margin-top:35px;
+
+font-size:1.15rem;
+
+font-weight:600;
+
+color:#ffd7e0;
+
+}
+
+/* =========================================
+   SCROLLBAR LETTER
+========================================= */
+
+.letterPaper::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+.letterPaper::-webkit-scrollbar-thumb{
+
+background:
+rgba(220,120,150,.35);
+
+border-radius:999px;
+
+}
+
+/* =========================================
+   FINAL MOBILE
+========================================= */
+
+@media(max-width:768px){
+
+.letterPaper{
+
+padding:28px;
+
+height:88vh;
+
+}
+
+.letterPaper h1{
+
+font-size:3rem;
+
+margin-bottom:25px;
+
+}
+
+#letterContent{
+
+font-size:1.35rem;
+
+line-height:1.8;
+
+}
+
+.endingCard{
+
+padding:30px;
+
+}
+
+.endingCard p{
+
+line-height:1.8;
+
+}
+
+}
+
+@media(max-width:480px){
+
+#letterContent{
+
+font-size:1.25rem;
+
+}
+
+.letterPaper{
+
+padding:22px;
+
+}
+
+}
